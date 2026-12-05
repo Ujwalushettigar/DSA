@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/Ujwalushettigar/DSA/tree/master/1688-count-of-matches-in-tournament) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Ujwalushettigar/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2413-smallest-even-multiple](https://github.com/Ujwalushettigar/DSA/tree/master/2413-smallest-even-multiple) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Ujwalushettigar/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2614-prime-in-diagonal](https://github.com/Ujwalushettigar/DSA/tree/master/2614-prime-in-diagonal) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Ujwalushettigar/DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Ujwalushettigar/DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/Ujwalushettigar/DSA/tree/master/0942-di-string-match) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/Ujwalushettigar/DSA/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Ujwalushettigar/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2706-buy-two-chocolates](https://github.com/Ujwalushettigar/DSA/tree/master/2706-buy-two-chocolates) |
 ## Prefix Sum
 |  |
