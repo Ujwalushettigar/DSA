@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0324-wiggle-sort-ii) |
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Ujwalushettigar/DSA/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Ujwalushettigar/DSA/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0867-transpose-matrix) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Ujwalushettigar/DSA/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/Ujwalushettigar/DSA/tree/master/0901-online-stock-span) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ujwalushettigar/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/Ujwalushettigar/DSA/tree/master/2390-removing-stars-from-a-string) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/Ujwalushettigar/DSA/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Ujwalushettigar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Ujwalushettigar/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Ujwalushettigar/DSA/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2784-check-if-array-is-good](https://github.com/Ujwalushettigar/DSA/tree/master/2784-check-if-array-is-good) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Ujwalushettigar/DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
