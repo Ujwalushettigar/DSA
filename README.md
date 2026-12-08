@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/Ujwalushettigar/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ujwalushettigar/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2256-minimum-average-difference](https://github.com/Ujwalushettigar/DSA/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Ujwalushettigar/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2614-prime-in-diagonal](https://github.com/Ujwalushettigar/DSA/tree/master/2614-prime-in-diagonal) |
 | [2706-buy-two-chocolates](https://github.com/Ujwalushettigar/DSA/tree/master/2706-buy-two-chocolates) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ujwalushettigar/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
+| [2256-minimum-average-difference](https://github.com/Ujwalushettigar/DSA/tree/master/2256-minimum-average-difference) |
 | [3028-ant-on-the-boundary](https://github.com/Ujwalushettigar/DSA/tree/master/3028-ant-on-the-boundary) |
 | [3096-minimum-levels-to-gain-more-points](https://github.com/Ujwalushettigar/DSA/tree/master/3096-minimum-levels-to-gain-more-points) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ujwalushettigar/DSA/tree/master/3364-minimum-positive-sum-subarray) |
