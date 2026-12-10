@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ujwalushettigar/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2351-first-letter-to-appear-twice](https://github.com/Ujwalushettigar/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2784-check-if-array-is-good](https://github.com/Ujwalushettigar/DSA/tree/master/2784-check-if-array-is-good) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Ujwalushettigar/DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3945-digit-frequency-score](https://github.com/Ujwalushettigar/DSA/tree/master/3945-digit-frequency-score) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ujwalushettigar/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Ujwalushettigar/DSA/tree/master/0338-counting-bits) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
+| [2351-first-letter-to-appear-twice](https://github.com/Ujwalushettigar/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Simulation
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Ujwalushettigar/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ujwalushettigar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ujwalushettigar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2351-first-letter-to-appear-twice](https://github.com/Ujwalushettigar/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/Ujwalushettigar/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Ujwalushettigar/DSA/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/Ujwalushettigar/DSA/tree/master/3838-weighted-word-mapping) |
@@ -385,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Ujwalushettigar/DSA/tree/master/0169-majority-element) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2351-first-letter-to-appear-twice](https://github.com/Ujwalushettigar/DSA/tree/master/2351-first-letter-to-appear-twice) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
