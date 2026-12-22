@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Ujwalushettigar/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ujwalushettigar/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1014-best-sightseeing-pair](https://github.com/Ujwalushettigar/DSA/tree/master/1014-best-sightseeing-pair) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Ujwalushettigar/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ujwalushettigar/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ujwalushettigar/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0930-binary-subarrays-with-sum) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Ujwalushettigar/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2351-first-letter-to-appear-twice](https://github.com/Ujwalushettigar/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2784-check-if-array-is-good](https://github.com/Ujwalushettigar/DSA/tree/master/2784-check-if-array-is-good) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [0860-lemonade-change](https://github.com/Ujwalushettigar/DSA/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/Ujwalushettigar/DSA/tree/master/0942-di-string-match) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Ujwalushettigar/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/Ujwalushettigar/DSA/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ujwalushettigar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Ujwalushettigar/DSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
