@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Ujwalushettigar/DSA/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/Ujwalushettigar/DSA/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Ujwalushettigar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/Ujwalushettigar/DSA/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ujwalushettigar/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Ujwalushettigar/DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Ujwalushettigar/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/Ujwalushettigar/DSA/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Ujwalushettigar/DSA/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Ujwalushettigar/DSA/tree/master/0338-counting-bits) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Ujwalushettigar/DSA/tree/master/0048-rotate-image) |
+| [0063-unique-paths-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Ujwalushettigar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
