@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [0790-domino-and-tromino-tiling](https://github.com/Ujwalushettigar/DSA/tree/master/0790-domino-and-tromino-tiling) |
 | [1014-best-sightseeing-pair](https://github.com/Ujwalushettigar/DSA/tree/master/1014-best-sightseeing-pair) |
+| [1143-longest-common-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/1143-longest-common-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ujwalushettigar/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ujwalushettigar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Ujwalushettigar/DSA/tree/master/0443-string-compression) |
 | [0942-di-string-match](https://github.com/Ujwalushettigar/DSA/tree/master/0942-di-string-match) |
+| [1143-longest-common-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/1143-longest-common-subsequence) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Ujwalushettigar/DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ujwalushettigar/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ujwalushettigar/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -504,4 +506,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Ujwalushettigar/DSA/tree/master/0062-unique-paths) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
