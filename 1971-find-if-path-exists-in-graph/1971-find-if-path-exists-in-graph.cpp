@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void bfs(int s,int d,vector<vector<int>>& adj,vector<int>& visit)
+    void bfs(int s,vector<vector<int>>& adj,vector<int>& visit)
     {
         queue<int> q;
         q.push(s);
@@ -40,7 +40,7 @@ public:
             adj[v].push_back(u);
         }
         vector<int> visit(n,0);
-        // bfs(source,destination,adj,visit);
+        // bfs(source,adj,visit);
         dfs(source,adj,visit);
         return visit[destination]==1;
     }
