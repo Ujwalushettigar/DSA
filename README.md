@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Ujwalushettigar/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
+| [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [0739-daily-temperatures](https://github.com/Ujwalushettigar/DSA/tree/master/0739-daily-temperatures) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Ujwalushettigar/DSA/tree/master/0860-lemonade-change) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Ujwalushettigar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0867-transpose-matrix) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Ujwalushettigar/DSA/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ujwalushettigar/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [0872-leaf-similar-trees](https://github.com/Ujwalushettigar/DSA/tree/master/0872-leaf-similar-trees) |
 | [1302-deepest-leaves-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1302-deepest-leaves-sum) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Ujwalushettigar/DSA/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Ujwalushettigar/DSA/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ujwalushettigar/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [1302-deepest-leaves-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1302-deepest-leaves-sum) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -418,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Ujwalushettigar/DSA/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
