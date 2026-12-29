@@ -1,37 +1,38 @@
 class Solution {
 public:
-    void dfs(int i,vector<vector<int>>& res,vector<int>& visit)
+    void dfs(int node,vector<vector<int>>& adj,vector<int>& visit)
     {
-        visit[i]=1;
-        for(int j:res[i])
+        visit[node]=1;
+        for(auto v:adj[node])
         {
-            if(visit[j]==0)
+            if(!visit[v])
             {
-                dfs(j,res,visit);
+                dfs(v,adj,visit);
             }
         }
     }
     int findCircleNum(vector<vector<int>>& isConnected) {
         int n=isConnected.size();
-        vector<vector<int>> res(n);
+        vector<vector<int>> adj(n);
         for(int i=0;i<n;i++)
         {
             for(int j=0;j<n;j++)
             {
                 if(isConnected[i][j]==1 && i!=j)
                 {
-                    res[i].push_back(j);
+                    adj[i].push_back(j);
+                    adj[j].push_back(i);
                 }
             }
         }
-        vector<int> visit(n,0);
         int cnt=0;
+        vector<int> visit(n+1,0);
         for(int i=0;i<n;i++)
         {
-            if(visit[i]==0)
+            if(!visit[i])
             {
+                dfs(i,adj,visit);
                 cnt++;
-                dfs(i,res,visit);
             }
         }
         return cnt;
