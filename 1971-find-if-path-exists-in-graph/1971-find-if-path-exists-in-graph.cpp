@@ -19,6 +19,17 @@ public:
             }
         }
     }
+    void dfs(int node,vector<vector<int>>& adj,vector<int>& visit)
+    {
+        visit[node]=1;
+        for(auto v:adj[node])
+        {
+            if(!visit[v])
+            {
+                dfs(v,adj,visit);
+            }
+        }
+    }
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
         vector<vector<int>> adj(n);
         for(int i=0;i<edges.size();i++)
@@ -29,7 +40,8 @@ public:
             adj[v].push_back(u);
         }
         vector<int> visit(n,0);
-        bfs(source,destination,adj,visit);
+        // bfs(source,destination,adj,visit);
+        dfs(source,adj,visit);
         return visit[destination]==1;
     }
 };
