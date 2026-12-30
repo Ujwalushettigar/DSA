@@ -26,7 +26,7 @@ public:
             }
         }
         int cnt=0;
-        vector<int> visit(n+1,0);
+        vector<int> visit(n,0);
         for(int i=0;i<n;i++)
         {
             if(!visit[i])
