@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ujwalushettigar/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1572-matrix-diagonal-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Ujwalushettigar/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ujwalushettigar/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1929-concatenation-of-array](https://github.com/Ujwalushettigar/DSA/tree/master/1929-concatenation-of-array) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/Ujwalushettigar/DSA/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Ujwalushettigar/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Ujwalushettigar/DSA/tree/master/0994-rotting-oranges) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1572-matrix-diagonal-sum) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ujwalushettigar/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Ujwalushettigar/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2614-prime-in-diagonal](https://github.com/Ujwalushettigar/DSA/tree/master/2614-prime-in-diagonal) |
 ## Database
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Ujwalushettigar/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Ujwalushettigar/DSA/tree/master/0994-rotting-oranges) |
 | [1302-deepest-leaves-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1302-deepest-leaves-sum) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ujwalushettigar/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
