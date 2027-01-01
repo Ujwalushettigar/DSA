@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Ujwalushettigar/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Ujwalushettigar/DSA/tree/master/0496-next-greater-element-i) |
+| [0542-01-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ujwalushettigar/DSA/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Ujwalushettigar/DSA/tree/master/0739-daily-temperatures) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Ujwalushettigar/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/Ujwalushettigar/DSA/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0542-01-matrix) |
 | [0790-domino-and-tromino-tiling](https://github.com/Ujwalushettigar/DSA/tree/master/0790-domino-and-tromino-tiling) |
 | [1014-best-sightseeing-pair](https://github.com/Ujwalushettigar/DSA/tree/master/1014-best-sightseeing-pair) |
 | [1143-longest-common-subsequence](https://github.com/Ujwalushettigar/DSA/tree/master/1143-longest-common-subsequence) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Ujwalushettigar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Ujwalushettigar/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Ujwalushettigar/DSA/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
@@ -399,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Ujwalushettigar/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Ujwalushettigar/DSA/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Ujwalushettigar/DSA/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Ujwalushettigar/DSA/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
