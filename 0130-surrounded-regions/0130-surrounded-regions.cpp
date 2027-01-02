@@ -4,17 +4,17 @@ public:
     {
         int n=board.size();
         int m=board[0].size();
-        if(r<0 || r>=n || c<0 || c>=m)
+        vector<int> dr={-1,0,1,0};
+        vector<int> dc={0,1,0,-1};
+        if(r<0 || c<0 || r>=n || c>=m)
         {
             return;
         }
-        if(visit[r][c] || board[r][c]=='X')
+        if(board[r][c]=='X' || visit[r][c])
         {
             return;
         }
         visit[r][c]=1;
-        vector<int> dr={-1,0,1,0};
-        vector<int> dc={0,1,0,-1};
         for(int i=0;i<4;i++)
         {
             int nr=r+dr[i];
@@ -30,12 +30,9 @@ public:
         {
             for(int j=0;j<m;j++)
             {
-                if(i==0 || j==0 || j==m-1 || i==n-1)
+                if((i==0 || j==0 || i==n-1 || j==m-1) && board[i][j]=='O')
                 {
-                    if(!visit[i][j] && board[i][j]=='O')
-                    {
-                        dfs(i,j,board,visit);
-                    }
+                    dfs(i,j,board,visit);
                 }
             }
         }
