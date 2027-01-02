@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Ujwalushettigar/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ujwalushettigar/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1014-best-sightseeing-pair](https://github.com/Ujwalushettigar/DSA/tree/master/1014-best-sightseeing-pair) |
+| [1020-number-of-enclaves](https://github.com/Ujwalushettigar/DSA/tree/master/1020-number-of-enclaves) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Ujwalushettigar/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Ujwalushettigar/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Ujwalushettigar/DSA/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Ujwalushettigar/DSA/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/Ujwalushettigar/DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Ujwalushettigar/DSA/tree/master/1020-number-of-enclaves) |
 | [1314-matrix-block-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1314-matrix-block-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ujwalushettigar/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Ujwalushettigar/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Ujwalushettigar/DSA/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Ujwalushettigar/DSA/tree/master/0872-leaf-similar-trees) |
+| [1020-number-of-enclaves](https://github.com/Ujwalushettigar/DSA/tree/master/1020-number-of-enclaves) |
 | [1302-deepest-leaves-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1302-deepest-leaves-sum) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -414,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Ujwalushettigar/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Ujwalushettigar/DSA/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Ujwalushettigar/DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Ujwalushettigar/DSA/tree/master/1020-number-of-enclaves) |
 | [1302-deepest-leaves-sum](https://github.com/Ujwalushettigar/DSA/tree/master/1302-deepest-leaves-sum) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ujwalushettigar/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
@@ -444,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Ujwalushettigar/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Ujwalushettigar/DSA/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Ujwalushettigar/DSA/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/Ujwalushettigar/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ujwalushettigar/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
